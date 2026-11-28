@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tower of Knowledge - Order</title>
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+    <header>
+        <h1 style=" color: white;">Tower of Knowledge Bookstore</h1>
+        <p>Place Your Order Online</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Book.html">Books Catalog</a>
+        <a href="order.html">Order Book</a>
+        <a href="about.html">About Us</a>
+    </nav>
+
+    <div class="container">
+        <h2>Book Order Form</h2>
+        <form onsubmit="processOrder(event)">
+            <label for="customerName">Full Name:</label>
+            <input type="text" id="customerName" placeholder="Enter your name">
+
+            <label for="bookSelect">Select Book:</label>
+            <select id="bookSelect">
+                <option value="65">Project Hail Mary - Andy Weir (65 SAR)</option>
+                <option value="90">The Muqaddimah - Ibn Khaldun (90 SAR)</option>
+                <option value="85">The Pragmatic Programmer - Andrew Hunt (85 SAR)</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1">
+
+            <button type="submit">Calculate & Submit Order</button>
+        </form>
+
+        <div id="orderSummary" class="result-box"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Tower of Knowledge Bookstore | CIS 201 Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

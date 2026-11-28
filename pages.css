@@ -1,0 +1,110 @@
+/* تنسيق عام للصفحة */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: darkslategray;
+    line-height: 1.6;
+}
+
+/* الهيدر وقائمة التنقل الموحدة */
+header {
+    background-color: midnightblue;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+nav {
+    background-color: darkslategray;
+    padding: 10px;
+    text-align: center;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+        nav a:hover {
+            color: silver;
+            text-decoration: underline;
+        }
+
+/* المحتوى الرئيسي */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border: 2px solid silver;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    color: midnightblue;
+}
+
+/* تنسيق الجداول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid darkslategray;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: midnightblue;
+    color: white;
+}
+
+/* تنسيق النماذج والأزرار */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px 0;
+    border: 1px solid darkslategray;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: midnightblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+    button:hover {
+        background-color: darkslategray;
+    }
+
+/* صندوق النتيجة */
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e8eef5;
+    border-left: 5px solid midnightblue;
+    display: none;
+}
+
+/* الفوتر الموحد */
+footer {
+    background-color: midnightblue;
+    color: silver;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
